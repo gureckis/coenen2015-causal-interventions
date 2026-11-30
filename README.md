@@ -70,6 +70,10 @@ The analysis scripts are provided as they were left in 2013–2015. They use abs
 - Causal links work with probability 0.8, and there are no background causes.
 - Times are in milliseconds.
 
+## License
+
+The data and the code written for this project are released under the [MIT License](LICENSE). Third-party libraries included with the task and plotting code (jQuery, jQuery UI, D3, Backbone, Underscore, Raphael, remark, psiTurk) keep their own licenses. If you use the data, please cite the paper above.
+
 ## Contact
 
 Todd Gureckis (todd.gureckis@nyu.edu). The experiment and analysis code was written by Anna Coenen.
