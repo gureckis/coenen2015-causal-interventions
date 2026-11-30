@@ -3,7 +3,7 @@
 This repository holds the data, experiment code, and analysis and modeling code for:
 
 > Coenen, A., Rehder, B., & Gureckis, T. M. (2015). Strategies to intervene on causal systems are adaptively selected. *Cognitive Psychology, 79*, 102–133.
-> [PDF](https://gureckislab.org/publications/CoenenRehderGureckis2015.pdf)
+> [Paper page](https://www.gureckislab.org/papers/ref/coenen2015strategies)
 
 In each experiment, participants on Amazon Mechanical Turk tested "computer chips" (small causal networks). On each problem they saw two candidate causal graphs, switched on one component at a time to see which other components came on, and then chose which of the two graphs described the chip. The paper asks whether their choice of which component to switch on follows information gain (IG), a positive test strategy (PTS), or a mixture of the two.
 
