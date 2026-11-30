@@ -1,0 +1,84 @@
+<!--WRAPPER-->
+<div id="wrapper">
+
+    <!--LOGIN FORM-->
+    <div name="login-form" class="login-form">
+
+        <!--HEADER-->
+        <div class="header">
+        <!--TITLE--><h1>Final Question</h1><!--END TITLE-->
+        <!--DESCRIPTION--><span>One more question</span><!-- END DESCRIPTION-->
+        </div>
+
+
+        <div class = "content">
+
+            <center>
+                    
+                    <!-- Image from: http://www.clker.com/clipart-1773.html-->
+            </center>
+            <p>You are shown a set of four cards above, each of which has a letter on one side and a number on the other side. 
+            <br>Which of the cards shown here would you have to turn over to find out if the following rule is true or false:</p>
+
+            <br>
+
+            <p style = "font-weight: bold">If there is a vowel on one side of the card, then there is an even number on the other side.</p>
+            <br>
+            <p>
+                <i>Click on every card you believe should be turned over to find out if this is true.<br> When you are done, click "Continue".</i>
+            </p>
+        </div>
+            <!--END CONTENT-->
+        <!--FOOTER-->
+        <div class="footer">
+        <!-- BUTTONS--> 
+            <input type="button" id = "continue"name="continue" value="Continue" class="button" /> 
+        </div>
+            <!--END FOOTER-->
+
+     <!--END LOGIN FORM-->
+    </div>
+<!-- END WRAPPER -->
+
+<script type="text/javascript">
+    
+d3.xml("static/images/Wason.svg", "image/svg+xml", function( xml ) {
+            var node = document.importNode(xml.documentElement, true);
+            $(".login-form center").append(node); 
+            
+            // Record Clicking
+            var selectedCards = [];
+
+            d3.select("#cards")
+                .selectAll("g")
+                .on("click",function(d,i) {
+
+
+                    var thiscard = d3.select(this);
+                    var thisbox = thiscard.select("path");
+                    var thisID = thiscard.attr("id");
+
+                    console.log(thisbox)
+
+                    if (thisbox.style("stroke-width") == "10px"){
+                        thisbox.style("stroke-width","5px")
+                        thisbox.style("stroke","black");
+
+                        var index = selectedCards.indexOf( thisID );
+                        if (index > -1) {
+                        selectedCards.splice(index, 1);
+                        }
+
+                    }
+                    else {
+                        thisbox.style("stroke-width","10px"),
+                        thisbox.style("stroke","red");;
+                        selectedCards.push( thisID );
+                    }
+                    
+                    console.log(selectedCards)
+            });
+
+        })
+
+</script>

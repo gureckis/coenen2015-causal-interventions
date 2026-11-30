@@ -1,0 +1,18 @@
+
+Experiment 1
+Mu: .5
+Kappa: 2.4
+Shape: 2.4
+Rate: 11.1
+
+
+IG Model
+single tau: 0.3717992
+shape: 2.5 
+rate: 6.3
+
+PTS
+single tau: 0.3043042
+shape: 5
+rate 15.7
+

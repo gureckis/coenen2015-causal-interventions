@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Causal Intervention Project</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+    <script src="scripts/remark.js" type="text/javascript"></script>
+    <script src="scripts/jquery-1.8.0.min.js" type="text/javascript"></script>
+    <script src="scripts/d3.v3.min.js"></script>
+    <script src="scripts/custom.js"></script>
+    <style type="text/css" media="screen">
+    @import "style.css";
+    </style>
+
+  </head>
+  <body>
+    <textarea id="source">
+    </textarea>
+    <script type="text/javascript">
+
+      // this loads the markdown slide content from a file
+      $.ajaxSetup({async:false});
+      $("#source").load("slides.md")
+
+      var slideshow = remark.alloc();
+
+      slideshow.slide('ternaryplot')
+               .setup(function() {
+        simplexPlot();
+      });
+
+      slideshow.slide('ternaryplot2')
+               .setup(function() {
+        simplexPlot();
+      });
+
+
+      slideshow.start();
+
+    </script>
+
+  </body>
+</html>

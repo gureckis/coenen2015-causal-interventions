@@ -1,0 +1,19 @@
+Check                                      Paper                             From these files        
+-----------------------------------------  --------------------------------  ------------------------
+Exp 1 participants                         105                               105                     
+Exp 1 problems per participant             27                                27                      
+Exp 1 accuracy: mean, SD, median           0.87, 0.14, 0.92                  0.865, 0.137, 0.926     
+Exp 1 interventions per problem: mean, SD  1.56, 0.59                        1.556, 0.594            
+Exp 2 PTS- participants                    62                                62                      
+Exp 2 PTS- accuracy, first 20 problems     0.80                              0.800                   
+Exp 2 PTS- accuracy, 20 transfer problems  0.88                              0.884                   
+Exp 2 PTS= participants                    60                                60                      
+Exp 2 PTS= accuracy, first 20 problems     0.92                              0.922                   
+Exp 2 PTS= accuracy, 20 transfer problems  0.88                              0.881                   
+Exp 3 participants: 4s, 8s, 60s            98, 98, 99 recruited; 4 excluded  96, 98, 99 in the files 
+Exp 3 mean RT (ms): 4s, 8s, 60s            2637, 3098, 4327                  2638, 3098, 4324        
+Exp 3 RT percentiles 5/25/50/75/95, 4s     1401 1772 2204 2866 5141          1401 1772 2204 2866 5141
+Exp 3 RT percentiles 5/25/50/75/95, 8s     1510 1974 2574 3530 6382          1510 1974 2574 3530 6382
+Exp 3 RT percentiles 5/25/50/75/95, 60s    1874 2587 3561 5050 8850          1874 2587 3562 5050 8850
+
+wrote verify/exp1_first_intervention.png

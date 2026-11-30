@@ -1,0 +1,116 @@
+<!-- WRAPPER-->
+<div id="wrapper">
+
+	<!--LOGIN FORM-->
+	<div name="login-form" class="login-form">
+
+		<!--HEADER-->
+	    <div class="header">
+	    <!--TITLE--><h1>Instruction Quiz</h1><!--END TITLE-->
+	    <!--DESCRIPTION--><span>Test your understanding of the game.</span><!-- END DESCRIPTION-->
+	    </div>
+	    <!--END HEADER-->
+		
+		<!--CONTENT-->
+	    <div class="content">
+
+		<div class="col1" style = "width: 710px;">
+			<div id="instructions">Before you test the first chip, please answer the questions below. If you wish to see the instructions again, click the "Repeat" button at the bottom left of the page.</div>
+			<div id="preq">
+
+			    <div class="question">
+			        <p class="questiontext">
+			        An arrow that points <b>from component A to component B</b> in a chip diagram means:
+			        </p>
+			        <select id="direction" name="direction">
+			            <option value="noresp" SELECTED></option>
+			            <option value="0">The two components influence each other</option>
+			            <option value="1">Component A can turn on component B</option>
+			            <option value="2">Component B can turn on component A</option>
+			        </select>
+			    </div>
+
+			    <div class="question">
+			        <p class="questiontext">
+			        Still thinking about the same type of chip, if component A is switched on, how often does it turn on component B?
+			        </p>
+			        <select id="changeeffect" name="changeeffect">
+			            <option value="noresp" SELECTED></option>
+			            <option value="0">Always</option>
+			            <option value="1">Most of the time but not always</option>
+			            <option value="2">Sometimes</option>
+			        </select>
+			    </div>
+
+			    <div class="question">
+			        <p class="questiontext">
+			        If arrows from two different components, <b>A and B, point at the same component, C</b>, that means: 
+			        </p>
+			        <select id="noisyor" name="noisyor">
+			            <option value="noresp" SELECTED></option>
+			            <option value="0">Both A and B need to be switched on to turn on C </option>
+			            <option value="1">Either A or B are sufficient to turn on C (unless the transmission fails)</option>
+			            <option value="2">If only one out of A or B is switched on, C will only turn on half the time</option>
+			        </select>
+			    </div>
+
+			    <div class="question">
+			        <p class="questiontext">
+			        What can cause components on a chip to be turned on?
+			        </p>
+			        <select id="noeffect" name="noeffect">
+			            <option value="noresp" SELECTED></option>
+			            <option value="0">They can be turned on from the outside by clicking on them</option>
+			            <option value="1">They can be turned on by other components that are connected to them</option>
+			            <option value="2">They can sometimes spontaneously turn on</option>
+			            <option value="3">All of the above are possible</option>
+			            <option value="4">Only the first two of the above are possible</option>
+
+			        </select>
+			    </div>
+
+			    <div class="question">
+			        <p class="questiontext">
+			        What is your bonus payment based on?
+			        </p>
+			        <select id="paymentbase" name="paymentbase">
+			            <option value="noresp" SELECTED></option>
+			            <option value="0">Performance in <b>one</b> arbitrarily chosen chip test</option>
+			            <option value="1">Performance in <b>all</b> chip tests</option>
+			            <option value="2">Performance in the <b>last</b> chip test</option>
+			        </select>
+			    </div>
+
+
+			    <div class="question">
+			        <p class="questiontext">
+			        	What determines the size of the bonus?
+			        </p>
+			        <select id="bonussize" name="bonussize">
+			            <option value="noresp" SELECTED></option>
+			            <option value="0">How long it takes to test the chip</option>
+			            <option value="1">Choice of the <b>correct chip diagram</b> at the end of the selected chip test</option>
+			            <option value="2">Both</option>
+			        </select>
+			    </div>
+			  
+			</div>
+		</div>
+
+
+	    </div>
+	    <!--END CONTENT-->
+	    
+	    <!--FOOTER-->
+	    <div class="footer">
+	    <!-- BUTTONS--> 
+	    	<input type="button" id = "startover"name="continue" value="Repeat" class="button" style = "float:left"/>
+	    	<input type="button" id = "continue"name="continue" value="Submit" class="button" /> 
+	    </div>
+	    <!-- END FOOTER -->
+
+	</div>
+	<!--END LOGIN FORM
+</div>
+<!-- END WRAPPER -->
+

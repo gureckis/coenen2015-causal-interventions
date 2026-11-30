@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+  	<head>
+	    <title>Causal Learning Experiment</title>
+	    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+		<script src="static/d3.v2.js"></script>
+
+		<link rel="stylesheet" href="static/jquery-ui.css" />
+		<script src="static/jquery-1.8.3.js"></script>
+		<script src="static/jquery-ui.js"></script>
+		<script src="static/json2.js" type="text/javascript"> </script>
+
+		<link rel=stylesheet href="static/task.css" type="text/css" media="screen">
+		<script type="text/javascript" src="static/likelihoods.js"></script> 
+		<script type="text/javascript" src="static/task.js"></script>	
+		<script type="text/javascript">
+		var assignmentId = "{{ assignmentId }}";
+	    var conditionno = {{cond}};
+	    var counterbalance = {{counter}};
+	    </script>	
+	</head>
+
+	<body onload="start_experiment();">
+	  	<noscript>
+			<h1>Warning: Javascript seems to be disabled</h1>
+			<p>This website requires that Javascript be enabled on your browser.</p>
+			<p>Instructions for enabling Javascript in your browser can be found <a
+				href="http://support.google.com/bin/answer.py?hl=en&answer=23852">here</a><p>
+		</noscript>
+	    <div id="body">
+	    	
+
+
+		</div>
+  	</body>
+
+</html>
+
+

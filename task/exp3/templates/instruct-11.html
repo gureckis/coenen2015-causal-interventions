@@ -1,0 +1,95 @@
+<!--WRAPPER-->
+<div id="wrapper">
+
+	<!--LOGIN FORM-->
+	<div name="login-form" class="login-form">
+
+		<!--HEADER-->
+	    <div class="header">
+	    <!--TITLE--><h1>Practice</h1><!--END TITLE-->
+	    <!--DESCRIPTION--><span>Please read the instructions carefully.</span><!-- END DESCRIPTION-->
+	    </div>
+	    <!--END HEADER-->
+		
+		<!--CONTENT-->
+	    <div class="content">
+	    	<div class="col1">
+	    	</div>
+	    	<div class="col2">
+
+
+	    	</div>
+	    </div>
+	    <!--END CONTENT-->
+	    
+	    <!--FOOTER-->
+	    <div class="footer">
+	    <!--LOGIN BUTTON--><input type="button" name="continue" value="Next" class="button" /><!--END LOGIN BUTTON-->
+	    </div>
+	    <!--END FOOTER-->
+
+	</div>
+	<!--END LOGIN FORM-->
+</div>
+<!-- END WRAPPER -->
+
+<script type="text/javascript">
+	var train = new Training ( ".col2", condition );
+	train.trainHypothesis( function() {
+		train.trainBoard();
+		$("#hypotheses").css("width","400px");
+
+		// Disable dragging (timeout necessary because board loads asynchronously)
+		// setTimeout(function(){
+		// 	console.log('disable')
+		// 	d3.select("#canvas").selectAll(".selectors").call(d3.behavior.drag().on("dragstart", null))
+		// },1100);
+	});
+
+	
+		$(document).ready(function(){
+		if (condition == 'temporal')
+			{
+				var text = "<p>\
+								During the actual chip testing task you will be able to finish testing once you think you have identified a chip.\
+							</p>\
+							<p>\
+								For training purposes, you will need to make <b>"+noTrainingtrials+" changes</b> before proceeding.\
+					    	</p>\
+					    	<p>\
+					    		Just move a colored hand onto a component and then watch the result, then repeat.\
+					    	</p>\
+					    	";
+				
+			}
+			else if (condition == 'atempBetween')
+			{
+				var text = "<p>\
+							During the actual chip testing task you will be able to finish testing once you think you have identified a batch of chips.\
+							</p>\
+							<p>\
+								For training purposes, you will need to test <b>"+noTrainingtrials+" chips</b> before proceeding.\
+					    	</p>\
+					    	<p>\
+					    		Just move a colored hand onto a component and then watch the result, then repeat.\
+					    	</p>\
+					    	";
+			}
+			else if (condition == 'atempReset')
+			{
+				var text = "<p>\
+								During the actual chip testing task you will only be allowed to turn on <b>one</b> of the components once before choosing a chip diagram.\
+							</p>\
+							<p>\
+								For training purposes, you will need to make <b>"+noTrainingtrials+" changes</b> before proceeding.\
+					    	</p>\
+					    	<p>\
+					    		Just click on a component, watch the result, then reset the chip and repeat.\
+					    	</p>\
+					    	";
+			}
+
+
+		$('.col1').html(text)
+	})
+</script>

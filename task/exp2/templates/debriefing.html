@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+ <head>
+	<link rel=stylesheet href="static/css/task.css" type="text/css" media="screen">
+</head>
+
+<body>
+	<!--WRAPPER-->
+	<div id="wrapper">
+	    <!--LOGIN FORM-->
+	    <div name="login-form" class="login-form" action="" method="post" style = "height: 820px">
+	        <!--HEADER-->
+	        <div class="header">
+	        <!--TITLE--><h1>Debrief</h1><!--END TITLE-->
+	        <!--DESCRIPTION--><span></span><!-- END DESCRIPTION-->
+	        </div>
+	        <!--END HEADER-->
+	        
+	        <!--CONTENT-->
+	        <div class="content" style = "height: 800px">
+
+	            <div class="col1" style = "width: 710px;">
+
+					<div id="debriefing">
+
+						<div id="debriefingtext">
+						<p>Thank you for your participation in our study! Your anonymous data makes an
+						important contribution to our understanding of human learning. </p>
+
+						<p>The goal of this study was to understand how people learn about causal systems by actively intervening on them. For example, we were interested whether people choose to change components that lead to different effects in the two possible chip types. Alternatively, people may like choosing components which generally lead to a large number of changes in other components on the board.</p>
+
+						<p>More generally, the goal of our research is to find out how people can learn about causality by actively exploring causal relationships in their environment. We want to understand if people can figure out how to "optimally" test their ideas about how a system works and whether they draw the right conclusions from these interactions. Ultimately, we are also interested in coming up with ways of helping people to better understand causal systems, which would have implicatons for education for example.</p>
+						
+						<p>If you have any questions about this research, you may contact the
+						principal investigator, Todd M. Gureckis at 6 Washington Place (859), New
+						York, NY, 10003 or email him at <a
+							href="mailto:todd.gureckis@nyu.edu">todd.gureckis@nyu.edu</a>.<p>
+						</div>
+
+							<p class="cool">Do you agree to the following statement?</p>
+								<div id="affirmationbox">
+									<p>I feel that I have been adequately debriefed about the nature
+										of the study.  The investigator has explained the purposes of the
+										research to me, and I feel that any questions I have asked were
+										satisfactorily answered.</p>
+										<table><tr>
+											<td id="affirmative" onClick="javascript:document.forms['accept'].submit()">Yes, I agree.</td>
+											<td id="negative" onClick="javascript:document.forms['decline'].submit()">No, please withhold my data. I will contact the experimenter with questions.</td>
+										</tr></table> 
+										<form id="accept" action="complete" method="post">
+											<input type="hidden" name="assignmentid" value="{{ assignmentId }}" />
+											<input type="hidden" name="workerid" value="{{ workerId }}" />
+											<input type="hidden" name="agree" value="true" />
+										</form>
+										<form id="decline" action="complete" method="post">
+											<input type="hidden" name="assignmentid" value="{{ assignmentId }}" />
+											<input type="hidden" name="workerid" value="{{ workerId }}" />
+											<input type="hidden" name="agree" value="false" />
+										</form>
+								</div>
+					</div>
+
+				</div>
+	        </div>
+	        <!--END CONTENT-->
+	    </div> <!--END LOGIN FORM-->
+	</div>
+	<!-- END WRAPPER -->
+
+</body>
+</html>

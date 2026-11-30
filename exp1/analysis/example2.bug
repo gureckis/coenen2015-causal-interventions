@@ -1,0 +1,24 @@
+
+model {
+# test[] ~ dcat(p)
+    for (i in 1:N) {
+        allChoices[i] ~ dcat(p[i,])
+
+        for (num in 1:3){
+            for (x in 1:Xlen){
+              prod[i,num,x] <- X[i,num,x] * params[x]
+            }
+           expNums[i,num] <- exp(sum(prod[i,num,])*invtemp)
+        }
+
+        for (opt in 1:3){
+        p[i,opt] <- expNums[i,opt] / sum(expNums[i,])
+}
+        
+    }
+   invtemp ~ dunif(0, 30)
+   for (p in 1: Xlen){
+    params[p] ~ dnorm(0,.00001)
+   }
+}
+

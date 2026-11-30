@@ -1,0 +1,46 @@
+
+<!--WRAPPER-->
+<div id="wrapper">
+    <!--LOGIN FORM-->
+    <div name="login-form" class="login-form" action="" method="post">
+        <!--HEADER-->
+        <div class="header">
+        <!--TITLE--><h1>End of training</h1><!--END TITLE-->
+        <!--DESCRIPTION--><span>All subsequent chip tests can be selected for payment</span><!-- END DESCRIPTION-->
+        </div>
+        <!--END HEADER-->
+        
+        <!--CONTENT-->
+        <div class="content">
+
+            <div class="col1" style = "width: 710px;"></div>
+        </div>
+        <!--END CONTENT-->
+                <!--FOOTER-->
+        <div class="footer">
+        <!--LOGIN BUTTON--><input type="button" name="continue" value="Next" class="button" /><!--END LOGIN BUTTON-->
+        </div>
+        <!--END FOOTER-->
+    </div> <!--END LOGIN FORM-->
+</div>
+<!-- END WRAPPER -->
+<script type="text/javascript">
+	$(document).ready(function(){
+        var chiptest = randomSection + 1; // (2 training rounds must be added & indexing starts at 0)
+
+		var text = "<p>\
+                        Your training chip tests are over. \
+                    </p>\
+                    <p>\
+						The chip test that was randomly selected for your payment is <b>chip test "+chiptest+"</b>!\
+					</p>\
+                    <p>\
+						In the selected chip test you earned <b>$"+bonus+"</b>. Your total payment for the experiment is <b>$"+payment+"</b>.\
+                    </p>\
+                    <p>\
+                    <br><br>\
+                        <i>Click \"Next\" to proceed to a final short survey.</i>\
+					</p>"
+		$('.col1').html(text);
+	})
+</script>
